@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Clock | Futuristic Digital Clock</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="clock-container">
+
+        <header class="top-header">
+            <div class="brand">
+                <span class="brand-icon">◈</span>
+                <span>CYBER CLOCK</span>
+            </div>
+
+            <div class="live-status">
+                <span class="status-dot"></span>
+                LIVE
+            </div>
+        </header>
+
+        <section class="clock-card">
+
+            <p class="eyebrow">CURRENT LOCAL TIME</p>
+
+            <h1 id="greeting">Good Evening</h1>
+
+            <div class="time-display">
+                <time id="clockTime">00:00:00</time>
+                <span id="period">PM</span>
+            </div>
+
+            <div class="date-display" id="clockDate">
+                Monday, December 03, 2026
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="clock-footer">
+
+                <div class="timezone">
+                    <span class="timezone-icon">◎</span>
+                    <div>
+                        <small>TIME ZONE</small>
+                        <p id="timezone">Loading...</p>
+                    </div>
+                </div>
+
+                <div class="format-control">
+                    <button id="format12" class="format-btn active">
+                        12 H
+                    </button>
+
+                    <button id="format24" class="format-btn">
+                        24 H
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="bottom-footer">
+            <span>PRECISION IN EVERY SECOND</span>
+            <span>DESIGNED WITH ♥</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
